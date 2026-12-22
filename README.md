@@ -27,7 +27,7 @@ Browser images, exit locations, residential addresses, own proxies and saved pro
 | Transport | Streamable HTTP |
 | Authentication | OAuth sign-in in your browser, or an API key in a header |
 | OAuth discovery | `https://api.browser.lol/.well-known/oauth-protected-resource/mcp` |
-| Account | With a free account your agent works in a session you start and keep open. With Plus and Premium it can also start sessions itself ([plans](https://browser.lol/en/upgrade)). |
+| Plan | Premium ([plans](https://browser.lol/en/upgrade)) |
 
 1. Add `https://api.browser.lol/mcp` to your client (see below).
 2. Sign in on the Browser.lol page that opens and allow access.
@@ -253,18 +253,11 @@ Open Settings › Tools › AI Assistant › Model Context Protocol (MCP) › Ad
 
 ## Plans
 
-| Account | What your agent can do |
-|---|---|
-| Free | Work in a session you start yourself and keep open in your browser. Free sessions show ads. |
-| Plus | Start one session at a time itself and work while you are away. |
-| Premium | The same with up to three sessions at a time, residential addresses, your own proxy and the REST API. |
-
-See [the plans](https://browser.lol/en/upgrade) for details and prices.
+The MCP server is included with Browser.lol Premium. See [the plans](https://browser.lol/en/upgrade) for pricing.
 
 ## How sessions work
 
-- On Plus and Premium, a page tool starts a session when none is running. With several sessions, your agent names the one to use.
-- On Free, your agent stops when you close the session's tab and gives you the link to open it again.
+- A page tool starts a session when none is running. With several sessions, your agent names the one to use.
 - Your agent can use the sessions you start yourself, and you can watch and manage the ones it starts.
 - Sessions end after their plan's idle or maximum runtime. Your agent closes its session when the work is done.
 - While you are in control, your agent pauses. It continues once you hand control back.
