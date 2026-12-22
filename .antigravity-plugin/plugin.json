@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "browserlol",
+  "displayName": "Browser.lol",
+  "version": "1.0.0",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
+  "logo": "assets/browserlol-plate.svg",
+  "suggestedPrompts": [
+    "Open example.com in a Browser.lol session and tell me what the page says.",
+    "Check my deployed page in Browser.lol: click through the sign-up form and list every failed request.",
+    "Continue in the Browser.lol session I have open and summarize the page."
+  ],
+  "author": {
+    "name": "Browser.lol",
+    "url": "https://browser.lol"
+  },
+  "homepage": "https://browser.lol/en/docs/mcp",
+  "repository": "https://github.com/BrowserProject/browserlol-mcp",
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "cloud-browser",
+    "browser-automation",
+    "live-view",
+    "web-testing",
+    "form-filling",
+    "devtools",
+    "mcp"
+  ]
+}

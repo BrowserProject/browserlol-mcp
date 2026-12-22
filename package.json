@@ -1,0 +1,33 @@
+{
+  "name": "@browserlol/pi",
+  "version": "1.0.0",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
+  "author": "Browser.lol <support@browser.lol> (https://browser.lol)",
+  "homepage": "https://browser.lol/en/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrowserProject/browserlol-mcp.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "browser",
+    "cloud-browser",
+    "browser-automation",
+    "live-view",
+    "web-testing",
+    "form-filling",
+    "devtools",
+    "mcp"
+  ],
+  "files": [
+    "skills",
+    "assets/browserlol-plate-512.png"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ],
+    "image": "https://raw.githubusercontent.com/BrowserProject/browserlol-mcp/main/assets/browserlol-plate-512.png"
+  }
+}

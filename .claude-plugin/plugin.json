@@ -1,5 +1,5 @@
 {
-  "name": "browser-lol",
+  "name": "browserlol",
   "displayName": "Browser.lol",
   "version": "1.0.0",
   "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
@@ -15,14 +15,13 @@
     "browser",
     "cloud-browser",
     "browser-automation",
-    "web",
-    "mcp",
     "live-view",
-    "form-filling",
     "web-testing",
-    "devtools"
+    "form-filling",
+    "devtools",
+    "mcp"
   ],
-  "icon": "./assets/browserlol-icon-512.png",
+  "icon": "./assets/browserlol-plate-512.png",
   "documentationUrl": "https://browser.lol/en/docs/mcp",
   "supportUrl": "https://browser.lol/en/contact",
   "privacyPolicyUrl": "https://browser.lol/en/legal/privacy",

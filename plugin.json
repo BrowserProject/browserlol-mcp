@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "browser-lol",
+  "name": "browserlol",
   "version": "1.0.0",
   "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
   "author": {
@@ -15,11 +15,10 @@
     "browser",
     "cloud-browser",
     "browser-automation",
-    "web",
-    "mcp",
     "live-view",
-    "form-filling",
     "web-testing",
-    "devtools"
+    "form-filling",
+    "devtools",
+    "mcp"
   ]
 }

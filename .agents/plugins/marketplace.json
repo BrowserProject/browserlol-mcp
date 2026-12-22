@@ -1,11 +1,11 @@
 {
-  "name": "browser-lol",
+  "name": "browserlol",
   "interface": {
     "displayName": "Browser.lol"
   },
   "plugins": [
     {
-      "name": "browser-lol",
+      "name": "browserlol",
       "source": {
         "source": "local",
         "path": "./"

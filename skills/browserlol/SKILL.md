@@ -1,5 +1,5 @@
 ---
-name: browser-lol
+name: browserlol
 description: Use a Browser.lol cloud browser through its MCP tools. Use when the user asks for Browser.lol, or for a task on a website that needs a real browser they can watch and take over, such as filling in a form, comparing pages or testing their own site. Not for questions you can answer without opening a page.
 ---
 

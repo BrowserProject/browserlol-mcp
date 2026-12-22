@@ -42,20 +42,36 @@ The plugin adds the server and a short skill that tells your agent how to use it
 **Claude Code**
 
 ```
-/plugin install browser-lol --marketplace BrowserProject/browserlol-mcp
+/plugin install browserlol --marketplace BrowserProject/browserlol-mcp
 ```
 
 **Codex**
 
 ```sh
 codex plugin marketplace add BrowserProject/browserlol-mcp
-codex plugin add browser-lol@browser-lol
+codex plugin add browserlol@browserlol
 ```
 
 **Gemini CLI**
 
 ```sh
 gemini extensions install https://github.com/BrowserProject/browserlol-mcp
+```
+
+**Antigravity**, **Kimi Code** and **Qwen Code** install from the same address:
+
+```sh
+agy plugin install https://github.com/BrowserProject/browserlol-mcp
+qwen extensions install BrowserProject/browserlol-mcp
+```
+
+In Kimi Code: `/plugins install https://github.com/BrowserProject/browserlol-mcp`
+
+**Pi** takes the skills from the package and the server from its own command:
+
+```sh
+pi install git:github.com/BrowserProject/browserlol-mcp
+pi mcp add browserlol --url https://api.browser.lol/mcp
 ```
 
 The repository also carries the manifests of the [Agent Plugins](https://agent-plugins.org) standard and of Grok Build (formerly Cursor).
@@ -253,7 +269,17 @@ See [the plans](https://browser.lol/en/upgrade) for details and prices.
 - Sessions end after their plan's idle or maximum runtime. Your agent closes its session when the work is done.
 - While you are in control, your agent pauses. It continues once you hand control back.
 
+## Development
+
+`plugin.config.json` is the one source of name, version and texts. `node scripts/build.mjs` writes every client's manifest from it, `--check` fails when one differs.
+
+- The name `browserlol` is permanent on several directories.
+- Tag a release `v<version>` and never force-push: directories pin its commit.
+- Gemini CLI and Kimi Code install the latest GitHub release. Never attach a package made for one directory to it, such as the ChatGPT ZIP.
+
 ## Security and privacy
+
+- The plugin runs no code on your machine and reads no files. Your client connects to `api.browser.lol` after you signed in there. Pages and what your agent types pass through the session on our servers.
 
 - A connected agent or API key acts on your account like a password. Disconnect an agent or revoke a key on the [AI agents page](https://browser.lol/en/dash/agents) as soon as you no longer use it.
 - Give each client or machine its own API key, so you can revoke access separately.

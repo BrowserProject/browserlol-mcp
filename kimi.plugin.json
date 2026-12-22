@@ -1,0 +1,17 @@
+{
+  "name": "browserlol",
+  "version": "1.0.0",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
+  "skills": "./skills/",
+  "mcpServers": {
+    "browserlol": {
+      "url": "https://api.browser.lol/mcp"
+    }
+  },
+  "interface": {
+    "displayName": "Browser.lol",
+    "shortDescription": "A cloud browser you can watch",
+    "developerName": "Browser.lol",
+    "websiteURL": "https://browser.lol"
+  }
+}

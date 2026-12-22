@@ -1,0 +1,26 @@
+{
+  "name": "browserlol",
+  "version": "1.0.0",
+  "displayName": "Browser.lol",
+  "tagline": "A cloud browser you can watch",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
+  "server": "https://api.browser.lol/mcp",
+  "author": { "name": "Browser.lol", "email": "support@browser.lol", "url": "https://browser.lol" },
+  "website": "https://browser.lol",
+  "homepage": "https://browser.lol/en/docs/mcp",
+  "repository": "https://github.com/BrowserProject/browserlol-mcp",
+  "support": "https://browser.lol/en/contact",
+  "privacy": "https://browser.lol/en/legal/privacy",
+  "terms": "https://browser.lol/en/legal/terms",
+  "license": "MIT",
+  "category": "Productivity",
+  "keywords": ["browser", "cloud-browser", "browser-automation", "live-view", "web-testing", "form-filling", "devtools", "mcp"],
+  "prompts": [
+    "Open example.com in a Browser.lol session and tell me what the page says.",
+    "Check my deployed page in Browser.lol: click through the sign-up form and list every failed request.",
+    "Continue in the Browser.lol session I have open and summarize the page."
+  ],
+  "logo": "assets/browserlol-plate.svg",
+  "logoPng": "assets/browserlol-plate-512.png",
+  "npmName": "@browserlol/pi"
+}

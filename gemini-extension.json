@@ -1,10 +1,12 @@
 {
-  "name": "browser-lol",
+  "name": "browserlol",
   "version": "1.0.0",
   "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
   "mcpServers": {
     "browserlol": {
-      "httpUrl": "https://api.browser.lol/mcp"
+      "type": "http",
+      "url": "https://api.browser.lol/mcp"
     }
-  }
+  },
+  "contextFileName": "GEMINI.md"
 }
