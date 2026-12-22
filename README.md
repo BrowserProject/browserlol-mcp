@@ -12,7 +12,7 @@ The server is hosted by Browser.lol: you install the plugin or add one address t
 
 - **A real browser in the cloud.** Each session runs in its own container. Nothing to install, no browser driver on your machine.
 - **Input like a person.** Every click, keystroke and scroll is real mouse and keyboard input with human timing.
-- **A live view link.** Your agent shares a link to the session. Open it to watch, take over at any time and hand control back. For a login or a captcha, your agent asks you to step in.
+- **A live view link.** Your agent shares a link to the session. Open it to watch, take over at any time and hand control back. For a login, or a step it cannot get past, your agent asks you to step in.
 - **Apps and developer tools.** Your agent installs what a session needs, for example the Session Inbox for sign-ups and verification codes. Agent DevTools for web development and debugging are part of every session.
 - **Sessions in other countries.** Start a session with an exit location in another country, a residential address or your own proxy, and with its own language and keyboard layout.
 - **Saved profiles.** Continue a saved profile with its logins and settings, or keep a session as a new one.
@@ -239,7 +239,7 @@ Open Settings › Tools › AI Assistant › Model Context Protocol (MCP) › Ad
 | `browser_drag` | Drag and drop: lists, sliders, canvas. |
 | `browser_file_upload` | Attach files through a file input. |
 | `browser_downloads` | List the session's downloads with a link to fetch each file. |
-| `browser_ask_user` | Hand the browser to the person watching for a login or a captcha. |
+| `browser_ask_user` | Hand the browser to the person watching for a login or a step the agent cannot get past. |
 | `browser_session_create` | Start a session with a browser image, exit location, screen size, language or keyboard layout. |
 | `browser_session_list` | List your sessions with quota and recent usage, also those you started yourself. |
 | `browser_session_update` | Rename a session or change its exit location. |

@@ -46,7 +46,7 @@ Do each step as a visitor would, with `browser_click`, `browser_fill_form` and `
 3. Submit only if step 1 allowed it.
 4. After each step compare the page with what you expected, and read the failed requests again.
 
-A login, a captcha or a one-time code belongs to the user: `browser_ask_user`.
+A login or a one-time code belongs to the user, and so does a captcha you cannot get past: `browser_ask_user`.
 
 If something fails, repeat it once after `browser_navigate` with `action: "reload"`. A failure that comes back is a finding; one that does not is reported as unstable.
 

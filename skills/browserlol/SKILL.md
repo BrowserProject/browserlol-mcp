@@ -24,7 +24,9 @@ A real desktop browser in an isolated session on Browser.lol's servers. The user
 
 ## Hand over to the user
 
-Logins, passwords, payment details, one-time codes and captchas are the user's to enter. Give them the live view link, say what is needed, then call `browser_ask_user`. Go on when it returns the page.
+Logins, passwords, payment details and one-time codes are the user's to enter. Do the rest yourself, and hand over a captcha or another step only when you cannot get past it.
+
+To hand over, give the user the live view link, say what is needed, then call `browser_ask_user`. Go on when it returns the page.
 
 ## When a call is refused
 
