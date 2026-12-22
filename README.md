@@ -6,7 +6,7 @@
 
 A real cloud browser for your AI agent. Connect Claude, ChatGPT, Cursor or any other MCP client to Browser.lol, and your agent opens pages, clicks, types and reads them in an isolated session on our servers. You watch live and take over whenever you want.
 
-This repository holds no code. The server is hosted by Browser.lol: you add one address to your client and sign in.
+The server is hosted by Browser.lol: you install the plugin or add one address to your client, then sign in. This repository holds the plugin's manifests, its skill and the setup guides.
 
 ## What your agent gets
 
@@ -17,7 +17,7 @@ This repository holds no code. The server is hosted by Browser.lol: you add one 
 - **Sessions in other countries.** Start a session with an exit location in another country, a residential address or your own proxy, and with its own language and keyboard layout.
 - **Saved profiles.** Continue a saved profile with its logins and settings, or keep a session as a new one.
 
-Available browser images and exit locations depend on your account.
+Browser images, exit locations, residential addresses, own proxies and saved profiles depend on your account.
 
 ## Quick start
 
@@ -27,13 +27,38 @@ Available browser images and exit locations depend on your account.
 | Transport | Streamable HTTP |
 | Authentication | OAuth sign-in in your browser, or an API key in a header |
 | OAuth discovery | `https://api.browser.lol/.well-known/oauth-protected-resource/mcp` |
-| Plan | Premium ([plans](https://browser.lol/en/upgrade)) |
+| Account | With a free account your agent works in a session you start and keep open. With Plus and Premium it can also start sessions itself ([plans](https://browser.lol/en/upgrade)). |
 
 1. Add `https://api.browser.lol/mcp` to your client (see below).
 2. Sign in on the Browser.lol page that opens and allow access.
 3. Give your agent a task, for example: *Open example.com in a Browser.lol session and tell me what the page says.*
 
 Clients without sign-in and your own code use an API key instead: `Authorization: Bearer YOUR_ACCESS_KEY` or `x-api-key: YOUR_ACCESS_KEY`. Create one on the [AI agents page](https://browser.lol/en/dash/agents) under Advanced. Keys in the URL are not accepted.
+
+## Install as a plugin
+
+The plugin adds the server and a short skill that tells your agent how to use it. Sign in when your client asks for it.
+
+**Claude Code**
+
+```
+/plugin install browser-lol --marketplace BrowserProject/browserlol-mcp
+```
+
+**Codex**
+
+```sh
+codex plugin marketplace add BrowserProject/browserlol-mcp
+codex plugin add browser-lol@browser-lol
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/BrowserProject/browserlol-mcp
+```
+
+The repository also carries the manifests of the [Agent Plugins](https://agent-plugins.org) standard and of Grok Build (formerly Cursor).
 
 ## Setup per client
 
@@ -182,7 +207,7 @@ Open Settings › Tools › AI Assistant › Model Context Protocol (MCP) › Ad
 
 | Tool | What it does |
 |---|---|
-| `browser_navigate` | Open a site through the address bar, search, go back or forward, or reload. Starts a session when none runs. |
+| `browser_navigate` | Open a site through the address bar, search, go back or forward, or reload. Starts a session when none runs, where your account lets agents start sessions. |
 | `browser_tabs` | List, open, switch to or close tabs. |
 | `browser_snapshot` | Read the page as a tree of elements with references, dialogs first. |
 | `browser_find` | Find elements by their text without reading the whole page. |
@@ -212,11 +237,18 @@ Open Settings › Tools › AI Assistant › Model Context Protocol (MCP) › Ad
 
 ## Plans
 
-The MCP server is included with Browser.lol Premium. See [the plans](https://browser.lol/en/upgrade) for pricing.
+| Account | What your agent can do |
+|---|---|
+| Free | Work in a session you start yourself and keep open in your browser. Free sessions show ads. |
+| Plus | Start one session at a time itself and work while you are away. |
+| Premium | The same with up to three sessions at a time, residential addresses, your own proxy and the REST API. |
+
+See [the plans](https://browser.lol/en/upgrade) for details and prices.
 
 ## How sessions work
 
-- A page tool starts a session when none is running. With several sessions, your agent names the one to use.
+- On Plus and Premium, a page tool starts a session when none is running. With several sessions, your agent names the one to use.
+- On Free, your agent stops when you close the session's tab and gives you the link to open it again.
 - Your agent can use the sessions you start yourself, and you can watch and manage the ones it starts.
 - Sessions end after their plan's idle or maximum runtime. Your agent closes its session when the work is done.
 - While you are in control, your agent pauses. It continues once you hand control back.

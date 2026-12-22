@@ -1,0 +1,20 @@
+{
+  "name": "browser-lol",
+  "interface": {
+    "displayName": "Browser.lol"
+  },
+  "plugins": [
+    {
+      "name": "browser-lol",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "browser-lol",
+  "description": "Browser.lol: a cloud browser for your AI agent.",
+  "owner": {
+    "name": "Browser.lol",
+    "email": "support@browser.lol"
+  },
+  "plugins": [
+    {
+      "name": "browser-lol",
+      "source": "./",
+      "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed."
+    }
+  ]
+}

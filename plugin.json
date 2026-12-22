@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "browser-lol",
+  "version": "1.0.0",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks and types while you watch live and take over when needed.",
+  "author": {
+    "name": "Browser.lol",
+    "email": "support@browser.lol",
+    "url": "https://browser.lol"
+  },
+  "homepage": "https://browser.lol/en/docs/mcp",
+  "repository": "https://github.com/BrowserProject/browserlol-mcp",
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "cloud-browser",
+    "browser-automation",
+    "web",
+    "mcp",
+    "live-view",
+    "form-filling",
+    "web-testing",
+    "devtools"
+  ]
+}
