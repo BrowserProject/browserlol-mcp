@@ -4,6 +4,8 @@
 
 # Browser.lol MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-browserproject-browserlol-mcp-35f12b80/badge.svg)](https://www.tensorblock.co/mcp/servers/github-browserproject-browserlol-mcp-35f12b80)
+
 A real cloud browser for your AI agent. Connect Claude, ChatGPT, Cursor or any other MCP client to Browser.lol, and your agent opens pages, clicks, types and reads them in an isolated session on our servers. You watch live and take over whenever you want.
 
 The server is hosted by Browser.lol: you install the plugin or add one address to your client, then sign in. This repository holds the plugin's manifests, its skill and the setup guides.
